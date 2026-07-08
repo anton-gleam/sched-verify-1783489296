@@ -1,9 +1,2 @@
 version: 1
-instructions: Scheduled agent deploy-reconcile verification blueprint.
-schedules:
-  - name: nightly-verify
-    prompt: EDITED nightly verification pass.
-    cadence: weekly
-  - name: weekly-report
-    prompt: Post the weekly report.
-    cadence: daily
+instructions: no schedules anymore.

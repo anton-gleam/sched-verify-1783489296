@@ -1,0 +1,9 @@
+version: 1
+instructions: Scheduled agent deploy-reconcile verification blueprint.
+schedules:
+  - name: nightly-verify
+    prompt: Run the nightly verification pass.
+    cadence: daily
+  - name: hourly-sweep
+    prompt: Sweep open items hourly.
+    cadence: hourly
